@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 
 const team = [
   { name: "Solmon Sharma", photo: "/team/solmon-sharma.jpg", role: "Founder & CEO", focus: "Design Head" },
+  { name: "Bhushan Raisinghani", photo: "/team/bhushan-raisinghani.jpg", role: "Structural Expert & Advisor", focus: "Holds an M.Tech (Res.) in Earthquake Resistant Design from Nirma University and brings 17+ years of expertise as a structural advisor. Specialises in steel, RC and composite structures, with a deep focus on structural dynamics, structural health monitoring (SHM) and resilience." },
   { name: "Upash Tamang", photo: "/team/upash-tamang.jpg", role: "Chief Operating Officer", focus: "Business strategy, growth and stakeholder relations" },
   { name: "Palden Gurung", photo: "/team/palden-gurung.jpg", role: "Senior Site Engineer", focus: "Site supervision and quality assurance" },
   { name: "Arati Sharma", photo: "/team/arati-sharma.jpg", role: "Site Engineer", focus: "On-site execution and progress monitoring" },
