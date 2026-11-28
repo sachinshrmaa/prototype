@@ -37,6 +37,8 @@ export function Footer() {
               ["/insights", "Insights"],
               ["/faq", "FAQ"],
               ["/careers", "Careers"],
+              ["/privacy", "Privacy policy"],
+              ["/terms", "Terms of use"],
             ].map(([href, label]) => (
               <li key={href}>
                 <Link href={href} className="hover:text-white">{label}</Link>
@@ -72,10 +74,17 @@ export function Footer() {
 
       <div className="container-page flex flex-col gap-3 border-t border-white/10 py-6 text-xs text-white/40 md:flex-row md:justify-between">
         <p>© {year} {site.name}. All rights reserved.</p>
-        <ul className="flex gap-5">
-          <li><Link href="/privacy" className="hover:text-white">Privacy policy</Link></li>
-          <li><Link href="/terms" className="hover:text-white">Terms of use</Link></li>
-        </ul>
+        <p>
+          Designed and developed by{" "}
+          <a
+            href="https://stipill.com"
+            className="text-white/60 hover:text-white"
+            target="_blank"
+            rel="noopener"
+          >
+            Stipill Solutions and Services
+          </a>
+        </p>
       </div>
     </footer>
   );
